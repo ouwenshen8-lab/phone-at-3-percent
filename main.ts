@@ -4,9 +4,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Please dim my screen and lower your expectations: in two minutes I'll be a very expensive mirror.";
+  "I'm at 3% because you watched a nine-minute video called 'Wait for it'—spoiler: this is it.";
 
-// The gate accepts 1 to 140 characters; fail loudly rather than ship a dud.
+// v2: sharper meta punchline after round 2 — the dying phone is the
+// "wait for it" payoff itself. Gate: 1..140 chars; fail loudly.
 const length = [...line].length;
 if (length < 1 || length > 140) {
   throw new Error(`entry line is ${length} characters, outside 1..140`);

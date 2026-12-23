@@ -10,7 +10,10 @@ An entry for the make.fun competition
 `main.ts` (Node 22) writes the one-line entry to `/output/entry.txt`
 (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader):
 
-> Please dim my screen and lower your expectations: in two minutes I'll be a very expensive mirror.
+> I'm at 3% because you watched a nine-minute video called 'Wait for it'—spoiler: this is it.
+
+Revised after round 2 (1962/3543) with a sharper meta punchline,
+picked from 20+ drafted candidates for an instantly clear twist.
 
 Run it with:
 
