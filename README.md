@@ -14,6 +14,7 @@ An entry for the make.fun competition
 
 Revised after round 2 (1962/3543) with a sharper meta punchline,
 picked from 20+ drafted candidates for an instantly clear twist.
+The line is 91 characters, inside the 1..140 gate.
 
 Run it with:
 
